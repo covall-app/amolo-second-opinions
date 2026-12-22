@@ -12,7 +12,7 @@ what they didn't do; ask for something they'd have to remember. When it can't te
 The notice we're working on says only *"Something new on Here's you."*
 
 ## How to answer
-1. **Answer the question on its own first.** Don't look for other people's answers until yours is written. If you've already seen one, say so.
+1. **Think it through on your own first.** Don't read the other answers until yours is written, unless the question sends you to them. Say which you'd seen.
 2. **Read the real code**, not a description of it. Each question names its files. If you couldn't open a file, say which.
 3. **Run the shared test** ([people.py](people.py)) on your changed copy, so all our numbers mean the same thing. If you can't run code, say so
    plainly and don't give numbers. Never estimate a number and show it as if you'd run it.
@@ -30,4 +30,4 @@ Anyone's real health data, record or words. Only counts, such as "13 notices in 
 ## The questions
 | | Question | Where it stands |
 |---|---|---|
-| 1 | [After a lasting change: told twice, then gone quiet](1_lasting_change/QUESTION.md) | Round 2 open: `comes_back.py` is the one to beat |
+| 1 | [After a lasting change: told twice, then gone quiet](1_lasting_change/QUESTION.md) | Round 3 open: try to break `quiet.py` |

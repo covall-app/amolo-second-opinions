@@ -40,6 +40,14 @@ repeats, and the easier a second rough patch is to miss.
 | Only its "still low" test, on `grok.py` | 17 of 20 | 24% | Later changes told twice (75 to 78%): settling together matters too |
 | Grok Bot's, and a thing goes back to its old life after one week near it | 16 of 20 | 92% | One lucky week brings the repeats back |
 | The same, after two weeks in a row | 17 of 20 | 82% | Still too many repeats |
-| **Goes back when three quarters of what dropped does, together** (`comes_back.py`) | 21 of 21 | 79 to 82% | One line a point over its mark on 1,500 people |
+| **Goes back when three quarters of what dropped does, together** (`comes_back.py`) | 21 of 21 | 79 to 82% | One line a point over its mark on 1,500 people; moves the baselines; many parts |
 | When more than half does | 19 of 20 | 87% | A gentle change in week 17 told twice, 78% |
 | When all of it does | 20 of 20 | 61 to 63% | Passes the repeats well; helps the illness less |
+
+## Then Gemini's: leave the baselines alone and stop looking back for a while
+| Tried | Marks passed | Second rough patch told (2 ordinary weeks between) | Ill 8 weeks, well 2, then rough: told | What's wrong with it |
+|---|---|---|---|---|
+| Gemini's answer (`gemini.py`): 16 weeks without the look-back after a notice | 18 of 21 | 47% | 7% | The lowest repeats of all, but the same hole as Grok's, and the long illness |
+| **It looks back again when three quarters of what dropped is back** (`quiet.py`) | **21 of 21** | 91% | 82 to 84% | The leading answer |
+| When more than half is back | 19 of 21 | 94% | 94% | A small change is told twice (71 to 74%) |
+| When all of it is back | 19 of 21 | 75% | 44% | Half closes the hole |
