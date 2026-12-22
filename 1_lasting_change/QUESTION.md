@@ -18,36 +18,35 @@ When someone's life changes for good:
    stays "under" for about 12 more weeks. It's all one run, already told, so **a separate new crash in that time is hardly ever told** (0 to 4%).
 
 ## Where it stands (22 Dec 2026)
-Round 1 asked only about being told twice. Grok and Gemini, without seeing each other's work, gave the **same one line**: fill the empty
-starting baselines when the baseline follows ([Grok](round_1/GROK.md), [Gemini](round_1/GEMINI.md)). Right about the cause. It cures the
-big changes, not the ordinary ones, and leaves the silence. **It isn't being used.**
+**Round 1** asked only about being told twice. Grok and Gemini, without seeing each other's work, gave the same one line
+([Grok](round_1/GROK.md), [Gemini](round_1/GEMINI.md)): right about the cause, but it cures only the big changes and leaves the silence.
+Gemini also saw why repeats linger: each thing settles in its own week, and the stragglers restart the run.
 
-Gemini saw why repeats linger: each thing settles in its own week, and the stragglers restart the run. From that, Claude's candidate,
-[together.py](together.py): **after 6 notice weeks in a row, every thing settles at once.**
+**Round 2: [Grok's answer](round_2/GROK.md) is the one to beat**, written out as [grok.py](grok.py). A thing that was under in a notice week
+forgets the old life the next time its baseline refreshes. It cures both faults, for big, small and gentle changes, early and later, and it
+held on made-up people it hadn't seen. It beats Claude's own candidate, [together.py](together.py). (If you were asked to beat
+`together.py`, beat `grok.py` instead.)
 
-| % of people (chance is about 55 to 60) | Today | Candidate |
+**Its hole, found by Claude:** a rough patch, a short good spell, then another rough patch. The first ordinary week refreshes the baseline
+to weeks that are mostly rough, and the old life has just been forgotten, so the second one looks ordinary.
+
+| % of people told about the second rough patch | Today | Grok's |
 |---|---|---|
-| A new crash told, 12 to 16 weeks after a lasting change | 0 to 4 | **85 to 93** |
-| Told again, change in week 17 | 4 to 69 | 58 to 68 |
-| Told again, change in week 6: four things a lot | 98 | about 60 |
-| Told again, change in week 6: **only steps and sleep** | 99 | **about 80** |
-| Told again, change in week 6: **four things gently** | 99 | **88** |
+| 2 ordinary weeks between | 92 | **56** |
+| 4 ordinary weeks between | 94 | **83** |
+| 6 or more between | 93 | 95 |
 
-Everything else is as today, and so is Alan's own two years (13 notices both ways).
+On Alan's own two years it gives 10 notices where today's rule gives 13. We don't know if the ones it drops are repeats or real.
 
 ## What's wanted now
-**Beat the candidate.** The two bold lines at the bottom are what's left: someone in their first two months whose life changes in a small or
-gentle way is still told twice too often. Improve `together.py`, or replace it with something simpler that does as well.
-
-Also: **try to break it.** What ordinary life would six bad weeks in a row, then settling, get wrong? A long illness that ends?
+**Close the hole without bringing the two faults back.** Nine repairs by Claude each did one or the other; they're in [TRIED.md](TRIED.md).
+If you think it can't be had both ways, show why. That's a good answer too.
 
 Run `python3 people.py your_copy.py`. It prints today's rule beside yours, with a pass or FAIL on each line:
 - told again after a lasting change: no more than 10 points above people where nothing changed
 - a separate new crash told at least 70% of the time
-- the first notice, ordinary rough patches and slow slides: no more than 3 points worse than today
+- the first notice, ordinary rough patches, a second rough patch and slow slides: no more than 3 points worse than today
 - steady people: no more notices than today
 
 One change, the smaller the better. No new thing to ask the person, and nothing new to read. An honest answer that passes most lines and
 says which it fails is worth having. If you think a mark is wrong, argue with it.
-
-What's already been tried is in [TRIED.md](TRIED.md).

@@ -68,6 +68,8 @@ def main():
         print('Nothing else worse')
         row('the lasting change itself told, week 6 (%)', lambda p: share(p, 8, 6, 9, ((6, 999, BIG),)), lambda y, t: y >= t - 3)
         for w in (6, 14, 22): row(f'an ordinary three-week rough patch told, week {w} (%)', lambda p: share(p, w + 2, w, w + 3, ((w, w + 3, PATCH),)), lambda y, t: y >= t - 3)
+        for gap in (2, 4):
+            b = 17 + gap; row(f'a rough patch, {gap} ordinary weeks, then another: second told (%)', lambda p: share(p, b + 2, b, b + 3, ((14, 17, PATCH), (b, b + 3, PATCH))), lambda y, t: y >= t - 3)
         for a, n in ((5, 12), (13, 12), (9, 16)): row(f'a slow slide told, from week {a} over {n} weeks (%)', lambda p: share(p, a + n + 3, a, 99, (), (a, n, SLIDE)), lambda y, t: y >= t - 3)
         row('steady people: told for nothing in 26 weeks (each)', each, lambda y, t: y <= t + .05)
         marks = [g for *_, g in rows if g is not None]; print(f"{sum(marks)} of {len(marks)} pass")
