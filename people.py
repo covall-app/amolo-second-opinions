@@ -13,6 +13,7 @@ SMALL = dict(steps=.75, sleep=.80)                               # only steps an
 GENTLE = dict(steps=.80, sleep=.87, resting=1.05, hrv=.86)       # four things, more gently
 CRASH = dict(steps=.75, sleep=.80, resting=1.07, hrv=.82)        # a separate three-week crash, on top
 PATCH = dict(steps=.78, sleep=.85, resting=1.06, hrv=.84)        # a three-week rough patch in an ordinary life
+ILL = dict(steps=.60, sleep=.85, resting=1.10, hrv=.75)         # a long illness, then well again
 SLIDE = dict(steps=.75, sleep=.80, resting=1.08, hrv=.80)        # where a slow slide ends up
 
 def load(path):
@@ -70,6 +71,7 @@ def main():
         for w in (6, 14, 22): row(f'an ordinary three-week rough patch told, week {w} (%)', lambda p: share(p, w + 2, w, w + 3, ((w, w + 3, PATCH),)), lambda y, t: y >= t - 3)
         for gap in (2, 4):
             b = 17 + gap; row(f'a rough patch, {gap} ordinary weeks, then another: second told (%)', lambda p: share(p, b + 2, b, b + 3, ((14, 17, PATCH), (b, b + 3, PATCH))), lambda y, t: y >= t - 3)
+        row('ill for 8 weeks, 2 weeks well, then a rough patch: told (%)', lambda p: share(p, 22, 20, 23, ((10, 18, ILL), (20, 23, PATCH))), lambda y, t: y >= 70)
         for a, n in ((5, 12), (13, 12), (9, 16)): row(f'a slow slide told, from week {a} over {n} weeks (%)', lambda p: share(p, a + n + 3, a, 99, (), (a, n, SLIDE)), lambda y, t: y >= t - 3)
         row('steady people: told for nothing in 26 weeks (each)', each, lambda y, t: y <= t + .05)
         marks = [g for *_, g in rows if g is not None]; print(f"{sum(marks)} of {len(marks)} pass")

@@ -22,30 +22,38 @@ When someone's life changes for good:
 ([Grok](round_1/GROK.md), [Gemini](round_1/GEMINI.md)): right about the cause, but it cures only the big changes and leaves the silence.
 Gemini also saw why repeats linger: each thing settles in its own week, and the stragglers restart the run.
 
-**Round 2: [Grok's answer](round_2/GROK.md) is the one to beat**, written out as [grok.py](grok.py). A thing that was under in a notice week
+**Round 2, [Grok's answer](round_2/GROK.md)**, written out as [grok.py](grok.py). A thing that was under in a notice week
 forgets the old life the next time its baseline refreshes. It cures both faults, for big, small and gentle changes, early and later, and it
-held on made-up people it hadn't seen. It beats Claude's own candidate, [together.py](together.py). (If you were asked to beat
-`together.py`, beat `grok.py` instead.)
+held on made-up people it hadn't seen. It beats Claude's own candidate, [together.py](together.py).
 
-**Its hole, found by Claude:** a rough patch, a short good spell, then another rough patch. The first ordinary week refreshes the baseline
-to weeks that are mostly rough, and the old life has just been forgotten, so the second one looks ordinary.
+**Its hole, found by Claude:** a rough patch, 2 ordinary weeks, then another rough patch: the second told about 55% of the time (today about 90%).
 
-| % of people told about the second rough patch | Today | Grok's |
+**[Grok Bot](round_2/GROK_BOT.md) closed it**, without having seen it: [grok_bot.py](grok_bot.py). A thing lets go of the old life only if it's
+**still low** when its baseline refreshes, so someone who has really picked up is still read against their old life. It named its own weak
+spot: someone ill for 8 weeks, well for 2, then in a rough patch is told 20% of the time (today 88%).
+
+**The leading candidate is Grok Bot's with one thing added by Claude**, [comes_back.py](comes_back.py): if three quarters of what had dropped
+comes back together within four weeks of settling, the old life comes back.
+
+| % of people, 1,500 new made-up ones | Grok Bot's | With the addition |
 |---|---|---|
-| 2 ordinary weeks between | 92 | **56** |
-| 4 ordinary weeks between | 94 | **83** |
-| 6 or more between | 93 | 95 |
+| Ill 8 weeks, well 2, then a rough patch: told | 20 | **79** |
+| A new crash after a lasting change: told | 93 | 92 |
+| Told again, gentle change in week 17 (the mark is 71) | 68 | **72**, a point over |
+| Every other repeat line | pass | pass |
 
-On Alan's own two years it gives 10 notices where today's rule gives 13. We don't know if the ones it drops are repeats or real.
+On Alan's own two years both give 11 notices where today's rule gives 13. We don't know if the ones that go are repeats or real.
 
 ## What's wanted now
-**Close the hole without bringing the two faults back.** Nine repairs by Claude each did one or the other; they're in [TRIED.md](TRIED.md).
-If you think it can't be had both ways, show why. That's a good answer too.
+**Beat `comes_back.py`, or break it.** (If you were asked to beat `together.py` or `grok.py`, beat this instead. If you've already written
+your answer, send it as it is.) Its weak spots: that line a point over its mark, how many parts it now has, and people with few things to
+read: with no watch, a rough patch is told only 20% of the time (as today). Something simpler that does as well would win.
 
 Run `python3 people.py your_copy.py`. It prints today's rule beside yours, with a pass or FAIL on each line:
 - told again after a lasting change: no more than 10 points above people where nothing changed
 - a separate new crash told at least 70% of the time
 - the first notice, ordinary rough patches, a second rough patch and slow slides: no more than 3 points worse than today
+- a rough patch soon after a long illness: told at least 70% of the time
 - steady people: no more notices than today
 
 One change, the smaller the better. No new thing to ask the person, and nothing new to read. An honest answer that passes most lines and

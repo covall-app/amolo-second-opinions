@@ -30,4 +30,4 @@ Anyone's real health data, record or words. Only counts, such as "13 notices in 
 ## The questions
 | | Question | Where it stands |
 |---|---|---|
-| 1 | [After a lasting change: told twice, then gone quiet](1_lasting_change/QUESTION.md) | Round 2 open: Grok's answer is the one to beat |
+| 1 | [After a lasting change: told twice, then gone quiet](1_lasting_change/QUESTION.md) | Round 2 open: `comes_back.py` is the one to beat |
